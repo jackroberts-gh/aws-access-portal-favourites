@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS Portal Favourites Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header>
+      <h1>AWS Portal Favourites</h1>
+      <p class="subtitle">Extension Settings</p>
+    </header>
+
+    <main>
+      <section class="setting-group">
+        <h2>Sorting Preferences</h2>
+
+        <div class="setting-item">
+          <label for="sort-mode">Sort accounts by:</label>
+          <select id="sort-mode" class="setting-select">
+            <option value="click_count">Click Count</option>
+            <option value="last_accessed">Last Accessed</option>
+          </select>
+          <p class="setting-description">
+            Choose how favorited accounts are sorted.
+          </p>
+        </div>
+
+        <div class="info-box">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8 7v4M8 5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <strong>Click Count:</strong> Most frequently accessed accounts appear first<br>
+            <strong>Last Accessed:</strong> Most recently accessed accounts appear first
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-section">
+        <h2>Statistics</h2>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" id="fav-count">-</div>
+            <div class="stat-label">Favorites</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="total-clicks">-</div>
+            <div class="stat-label">Total Clicks</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="version">Version 1.5.1</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

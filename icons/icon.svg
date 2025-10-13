@@ -1,0 +1,22 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#232F3E"/>
+
+  <!-- AWS-style orange accent -->
+  <circle cx="64" cy="64" r="54" fill="#232F3E" stroke="#FF9900" stroke-width="2"/>
+
+  <!-- Star icon -->
+  <path d="M64 28L72.18 52.82L98 61L72.18 69.18L64 94L55.82 69.18L30 61L55.82 52.82L64 28Z"
+        fill="#FFB000"
+        stroke="#FFD700"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Small AWS cube icon in corner -->
+  <g transform="translate(90, 90) scale(0.6)">
+    <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M16 0L30 8.00879V23.9912L16 32L2 23.9912V8.00879L16 0ZM6 21.7382V12.5279L14 17.4312V26.3146L6 21.7382ZM18 26.3146L26 21.7382V13.265L18 17.761V26.3146ZM16 4.54128L24.6614 9.49612L16.2831 14.2047L7.99142 9.12264L16 4.54128Z"
+          fill="#FF9900"/>
+  </g>
+</svg>

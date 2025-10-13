@@ -1,0 +1,27 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build extension
+        run: zip -r aws-portal-extension.zip manifest.json content.js styles.css popup.html popup.js popup.css icons/
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: aws-portal-extension.zip
+          generate_release_notes: true
+          make_latest: true
+          fail_on_unmatched_files: true
